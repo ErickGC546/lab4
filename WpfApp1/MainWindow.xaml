@@ -1,0 +1,30 @@
+﻿<Window x:Class="NeptunoApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Neptuno - Listados" Height="650" Width="900">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="250"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="0,0,0,8">
+            <Button x:Name="btnCargarProductos" Click="BtnCargarProductos_Click" Padding="8,4" Margin="0,0,8,0">Cargar Productos</Button>
+        </StackPanel>
+
+        <DataGrid x:Name="dgProductos" Grid.Row="1" AutoGenerateColumns="True" IsReadOnly="True"/>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="2" Margin="0,12,0,8" VerticalAlignment="Center">
+            <TextBlock VerticalAlignment="Center" Text="Nombre contacto:" Margin="0,0,4,0"/>
+            <TextBox x:Name="txtNombreContacto" Width="180" Margin="0,0,12,0"/>
+            <TextBlock VerticalAlignment="Center" Text="Ciudad:" Margin="0,0,4,0"/>
+            <TextBox x:Name="txtCiudad" Width="150" Margin="0,0,12,0"/>
+            <Button x:Name="btnBuscarProveedores" Click="BtnBuscarProveedores_Click" Padding="8,4">Buscar Proveedores</Button>
+            <Button x:Name="btnLimpiar" Click="BtnLimpiar_Click" Padding="8,4" Margin="8,0,0,0">Limpiar</Button>
+        </StackPanel>
+
+        <DataGrid x:Name="dgProveedores" Grid.Row="3" AutoGenerateColumns="True" IsReadOnly="True"/>
+    </Grid>
+</Window>
